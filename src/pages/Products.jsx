@@ -51,7 +51,7 @@ export default function Products() {
                         <tr key={p.id}>
                             <td>{p.id}</td>
                             <td>{p.nome}</td>
-                            <td>R$ {p.preco.toFixed(2)}</td>
+                            <td>R$ {Number(p.preco).toFixed(2)}</td>
                             <td>{p.ativo ? "Sim" : "Não"}</td>
                             <td>{p.data_criacao}</td>
                             <td>{p.data_atualizacao}</td>
